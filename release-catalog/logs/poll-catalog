@@ -348,3 +348,29 @@
        .
        ("3e24a53fdb46e547e0ee3610a2925a1e23bbb709"
         "6c0b906201830a0aa0225ae665fb19514e9f9b73")))
+;; ============================================================
+;; Appended 1795475456 : Monday, November 23rd, 2026 11:10:56pm
+#hash(("git://github.com/racket/scribble/?path=scribble#release"
+       .
+       ("ee3a31f53b0caea3ee34358db9ccfb0f8c2ad7d2"
+        "295e06684536ad88c7c747b991b35232e3b80005"))
+      ("git://github.com/racket/scribble/?path=scribble-doc#release"
+       .
+       ("ee3a31f53b0caea3ee34358db9ccfb0f8c2ad7d2"
+        "295e06684536ad88c7c747b991b35232e3b80005"))
+      ("git://github.com/racket/scribble/?path=scribble-html-lib#release"
+       .
+       ("ee3a31f53b0caea3ee34358db9ccfb0f8c2ad7d2"
+        "295e06684536ad88c7c747b991b35232e3b80005"))
+      ("git://github.com/racket/scribble/?path=scribble-lib#release"
+       .
+       ("ee3a31f53b0caea3ee34358db9ccfb0f8c2ad7d2"
+        "295e06684536ad88c7c747b991b35232e3b80005"))
+      ("git://github.com/racket/scribble/?path=scribble-test#release"
+       .
+       ("ee3a31f53b0caea3ee34358db9ccfb0f8c2ad7d2"
+        "295e06684536ad88c7c747b991b35232e3b80005"))
+      ("git://github.com/racket/scribble/?path=scribble-text-lib#release"
+       .
+       ("ee3a31f53b0caea3ee34358db9ccfb0f8c2ad7d2"
+        "295e06684536ad88c7c747b991b35232e3b80005")))
