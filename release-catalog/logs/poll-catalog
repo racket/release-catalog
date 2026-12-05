@@ -396,3 +396,25 @@
        .
        ("779322107d57aae79d0dd8988b76ac24adf57ad9"
         "b50cdfa6472d476750bb7437117e1c3b4637f97c")))
+;; ============================================================
+;; Appended 1796428910 : Saturday, December 5th, 2026 12:01:50am
+#hash(("git://github.com/racket/htdp/?path=htdp#release"
+       .
+       ("b50cdfa6472d476750bb7437117e1c3b4637f97c"
+        "3d0b55bec72ab764bc8ab37ce3cee6f29a563e8c"))
+      ("git://github.com/racket/htdp/?path=htdp-doc#release"
+       .
+       ("b50cdfa6472d476750bb7437117e1c3b4637f97c"
+        "3d0b55bec72ab764bc8ab37ce3cee6f29a563e8c"))
+      ("git://github.com/racket/htdp/?path=htdp-drracket-test#release"
+       .
+       ("b50cdfa6472d476750bb7437117e1c3b4637f97c"
+        "3d0b55bec72ab764bc8ab37ce3cee6f29a563e8c"))
+      ("git://github.com/racket/htdp/?path=htdp-lib#release"
+       .
+       ("b50cdfa6472d476750bb7437117e1c3b4637f97c"
+        "3d0b55bec72ab764bc8ab37ce3cee6f29a563e8c"))
+      ("git://github.com/racket/htdp/?path=htdp-test#release"
+       .
+       ("b50cdfa6472d476750bb7437117e1c3b4637f97c"
+        "3d0b55bec72ab764bc8ab37ce3cee6f29a563e8c")))
