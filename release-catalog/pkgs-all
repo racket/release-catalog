@@ -2270,7 +2270,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . ("scribble-lib" "scribble-doc"))
 (description . "Racket documentatation and typesetting tool")
 (name . "scribble")
@@ -2279,7 +2279,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . ("racket-index" "net-doc" "scheme-lib" "draw-doc" "at-exp-lib" "base" "compatibility-lib" "draw-lib" "pict-lib" "pict-doc" "sandbox-lib" "scribble-lib" "scribble-text-lib" "racket-doc"))
 (description . "documentation part of \"scribble\"")
 (name . "scribble-doc")
@@ -2288,7 +2288,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . ("scheme-lib" "base" "at-exp-lib" "scribble-text-lib"))
 (description . "Language for HTML with embedded Racket code")
 (name . "scribble-html-lib")
@@ -2297,7 +2297,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . ("scheme-lib" "base" "compatibility-lib" "scribble-text-lib" "scribble-html-lib" "planet-lib" "net-lib" "at-exp-lib" "draw-lib" "syntax-color-lib" "sandbox-lib" "rackunit-lib"))
 (description . "implementation (no documentation) part of \"scribble\"")
 (name . "scribble-lib")
@@ -2306,7 +2306,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . ("at-exp-lib" "base" "eli-tester" "rackunit-lib" "sandbox-lib" "scribble-doc" "scribble-lib" "scribble-text-lib" "racket-index"))
 (description . "tests for \"scribble\"")
 (name . "scribble-test")
@@ -2315,7 +2315,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . (("base" #:version "8.2.0.7") "at-exp-lib"))
 (description . "Language for text with embedded Racket code")
 (name . "scribble-text-lib")

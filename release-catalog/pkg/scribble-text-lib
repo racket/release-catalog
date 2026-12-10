@@ -2,7 +2,7 @@
 #hash(
 (author . "mflatt@racket-lang.org eli@racket-lang.org")
 (authors . ("mflatt@racket-lang.org" "eli@racket-lang.org"))
-(checksum . "295e06684536ad88c7c747b991b35232e3b80005")
+(checksum . "bc507badae69310d5a7ee8dea9ae3600c4bb19aa")
 (dependencies . (("base" #:version "8.2.0.7") "at-exp-lib"))
 (description . "Language for text with embedded Racket code")
 (name . "scribble-text-lib")
