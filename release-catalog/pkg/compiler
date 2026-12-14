@@ -2,7 +2,7 @@
 #hash(
 (author . "mflatt@racket-lang.org")
 (authors . ("mflatt@racket-lang.org"))
-(checksum . "68a510961a520f6ef196e02dabd18df8b5dba85e")
+(checksum . "fd2da18290d6ebf689f5b40a4c64a6d208f931cb")
 (dependencies . ("compiler-lib"))
 (description . "Racket compilation tools, such as `raco exe'")
 (name . "compiler")
